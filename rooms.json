@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "name": "Sala New York",
+    "capacity": 6
+  },
+  {
+    "id": "2",
+    "name": "Sala Brooklyn",
+    "capacity": 4
+  },
+  {
+    "id": "3",
+    "name": "Sala Queens",
+    "capacity": 10
+  },
+  {
+    "id": "4",
+    "name": "Coworking El Bronx",
+    "capacity": 8
+  },
+  {
+    "id": "5",
+    "name": "Coworking Staten Island",
+    "capacity": 12
+  }
+]

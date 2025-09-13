@@ -1,0 +1,16 @@
+[
+  {
+    "id": "871a618c-9f1a-4277-bb82-be4e6dcb36e6",
+    "roomId": "1",
+    "time": "2025-09-13T10:00",
+    "username": "Elena"
+  },
+  {
+    "id": "ca6231f2-c47c-4757-9cfe-213f9b637203",
+    "roomId": "4",
+    "roomName": "Coworking El Bronx",
+    "time": "2025-09-13T10:00",
+    "username": "Elena",
+    "people": 3
+  }
+]
